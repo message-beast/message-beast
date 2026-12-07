@@ -153,4 +153,4 @@
 
 [mbuild building language](https://github.com/message-beast/mbuild)
 
-[tiny kernel](https://github.com/message-beast/thiny-kernel)
+[tiny kernel](https://github.com/message-beast/toy-kernel)
