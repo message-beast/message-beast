@@ -1,6 +1,6 @@
 ## HI THERE 👋
 ## MESSAGE BEAST
-<div style="background-color: rgb(191, 89, 22); padding: 25px; border-radius: 10px;">
+<div>
     <h1>Engineering focus ⚡️</h1>
     <ul>
         <li><b>SYSTEM ENGINEERING</b></li>
@@ -14,8 +14,8 @@
     </ul>
 </div>
 <br><br>
-<div style="background-color: rgb(4, 44, 120); padding: 25px; border-radius: 10px;">
-<h2>PROBLEM SOLVING CAPABILITIES</h2>
+<div>
+<h2>PROBLEM SOLVING CAPABILITIE 💥</h2>
 <br>
 <ul>
     <li><b>Bare metal, (eg embedded devices and custom kernel)</b></li>
@@ -32,15 +32,115 @@
 
 
 <br>
-<div style="background-color: rgb(72, 0, 139); padding: 5px 10px; border-radius: 15px; text-align: center;">
-<h2>Favorite Language? <br><br>C & ASSEMBLY </h2>
+<div>
+<h2>Favorite Language 😍<br><br>C & ASSEMBLY </h2>
 </div>
 <br><br>
-<div style="padding: 15px; border: 2px solid rgb(131, 131, 131); border-radius: 15px;">
+<div>
     <h2>Experience</h2>
-    <p>has experience more than 10+ years on software engineering</p>
+    <p><b>has experience more than 10+ years on software engineering</b></p>
 </div>
 
+<br>
+
+<div>
+    <h2 align="center">Mostly used languages</h2>
+    <div>
+        <h3>SYSTEM PROGRAMING LANGUAGE</h3>
+        <ul>
+            <li><b>C<b></li>
+            <li><b>MULTI ARCH ASSEMBLY</b></li>
+            <li>LINKER SCRIPT</li>
+        </ul>
+    </div>
+    <div>
+        <h3>BACKEND ENGINEERING</h3>
+        <ul>
+            <li><b>NODE JS<b></li>
+            <li><b>PYTHON</b></li>
+            <li><b>C++</b></li>
+            <li>C</li>
+        </ul>
+    </div>
+    <div>
+        <h3>FRONT END ENGINEERING</h3>
+        <ul>
+            <li><b>JS<b></li>
+            <li><b>PYTHON</b></li>
+            <li><b>C</b></li>
+            <li><b>WEB ASSEMBLY</b></li>
+            <li>TYPE SCRIPT</li>
+        </ul>
+    </div>
+</div>
+
+<div>
+    <h2 align="center">Mostly used Frameworks</h2>
+    <div>
+        <h3>BACKEND FRAMEWORK</h3>
+        <ul>
+            <li><b>EXPRESS JS<b></li>
+            <li><b>DJANGO</b></li>
+            <li><b>CROW</b></li>
+            <li><b>FASTAPI</b></li>
+            <li><b>FLASK</b></li>
+        </ul>
+    </div>
+    <div>
+        <h3>FRONTEND FRAMEWORKS</h3>
+        <ul>
+            <li><b>REACT<b></li>
+            <li><b>REACT NATIVE</b></li>
+            <li><b>NEXT JS</b></li>
+            <li><b>GTK</b></li>
+            <li><b>PYSIDE6</b></li>
+            <li><b>SMGUI</b></li>
+            <li><b>X11 REDNERING BACKEND</b></li>
+            <li><b>OPEN GL BACKEND</b></li>
+        </ul>
+    </div>
+</div>
+
+
+<div>
+    <h2 align="center">Mostly used state manager and databse engines</h2>
+    <div>
+        <h3>STATE MANAGMENT</h3>
+        <ul>
+            <li><b>REDUX<b></li>
+            <li><b>ZUSTAND</b></li>
+        </ul>
+    </div>
+    <div>
+        <h3>DATABASE ENGINES</h3>
+        <ul>
+            <li><b>POSTGRESQL<b></li>
+            <li><b>MYSQL</b></li>
+            <li><b>MANGODB</b></li>
+            <li><b>SQLITE</b></li>
+        </ul>
+    </div>
+</div>
+
+<div>
+    <h2 align="center">Mostly used search engine and caching</h2>
+    <div>
+        <h3>SEARCH ENGINE</h3>
+        <ul>
+            <li><b>ELASTIC SEARCH<b></li>
+        </ul>
+    </div>
+    <div>
+        <h3>CACHING</h3>
+        <ul>
+            <li><b>REDIS<b></li>
+        </ul>
+    </div>
+</div>
+
+
+## NOTICE
+**If needed i also created many database, search, state managment, caching engines, and even new engines that was required to the project. and most probably i will write what the project needs and optimize it for the hardware and it can be both effective and efficient.**
 
 <br><br>
 
