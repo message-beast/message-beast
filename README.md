@@ -36,10 +36,6 @@
 <h2>Favorite Language 😍<br><br>C & ASSEMBLY </h2>
 </div>
 <br><br>
-<div>
-    <h2>Experience</h2>
-    <p><b>has experience more than 10+ years on software engineering</b></p>
-</div>
 
 <br>
 
