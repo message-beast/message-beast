@@ -1,7 +1,7 @@
 ## HI THERE 👋
 ## MESSAGE BEAST
 <div>
-    <h1>Engineering focus ⚡️</h1>
+    <h1>ENGINEERING FOCUS ⚡️</h1>
     <ul>
         <li><b>SYSTEM ENGINEERING</b></li>
         <li><b>BACKEND ENGINEERING</b></li>
@@ -15,7 +15,7 @@
 </div>
 <br><br>
 <div>
-<h2>PROBLEM SOLVING CAPABILITIE 💥</h2>
+<h2>PROBLEM SOLVING CAPABILITIES 💥</h2>
 <br>
 <ul>
     <li><b>Bare metal, (eg embedded devices and custom kernel)</b></li>
